@@ -1,0 +1,5 @@
+ID,Actividad,Área,Responsable,Estatus,Avance (%),Fecha de inicio,Comentarios,Fecha estimada de término
+PROY-1001,Prueba,Informática,Francisco,Pendiente,13,10/11/2025,Prueba,12/11/2025
+PROY-1002,Prueba,Planeación y Evaluación,Christian,Pendiente,50,06/11/2025,Prueba,10/11/2025
+PROY-1003,Comida,Vinculación,Sandra,Completado,100,05/11/2025,Comida recibida y lista,07/11/2025
+PROY-1004,Tendido de cable,Infraestructura,Jorge,En progreso,60,06/11/2025,Casi todo listo,07/11/2025
